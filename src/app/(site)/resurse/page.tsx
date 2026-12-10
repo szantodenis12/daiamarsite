@@ -52,7 +52,7 @@ export default function ResursePage() {
               <Reveal as="li" key={a.slug} delay={i * 80}>
                 <Link href={`/resurse/${a.slug}/`} className={styles.card}>
                   <span className={styles.cover}>
-                    <Image src={cover.src} alt={cover.alt} fill sizes="(max-width: 900px) 100vw, 400px" />
+                    <Image src={cover.src} alt={cover.alt} fill sizes="(max-width: 900px) 100vw, min(40vw, 640px)" quality={85} />
                   </span>
                   <span className={styles.cardBody}>
                     <span className={styles.meta}>

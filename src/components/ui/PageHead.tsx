@@ -40,7 +40,7 @@ export default function PageHead({ title, intro, crumbs, image }: Props) {
         {image && (
           <Reveal variant="image" className={styles.pageHeadImage}>
             <ParallaxImage speed={0.1} className={styles.pxFill}>
-              <Image src={image.src} alt={image.alt} fill sizes="(max-width: 900px) 100vw, 480px" priority fetchPriority="high" />
+              <Image src={image.src} alt={image.alt} fill sizes="(max-width: 900px) 106vw, min(60vw, 1000px)" quality={85} priority fetchPriority="high" />
             </ParallaxImage>
           </Reveal>
         )}

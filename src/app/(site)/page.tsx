@@ -165,7 +165,7 @@ export default function HomePage() {
               <HeroVideo poster="/video/daiamar-birou-poster.jpg" label="Echipa Daiamar la lucru, în biroul din Oradea" />
             </Parallax>
             <Parallax speed={-0.06} className={styles.collageSmall}>
-              <Image src={photos.heroSmall.src} alt={photos.heroSmall.alt} fill sizes="240px" />
+              <Image src={photos.heroSmall.src} alt={photos.heroSmall.alt} fill sizes="340px" quality={85} />
             </Parallax>
             <Parallax speed={-0.1} className={`${styles.chipPos} ${styles.chipTop}`}>
               <div className={styles.chip} style={{ "--d": "700ms" } as React.CSSProperties}>
@@ -231,7 +231,7 @@ export default function HomePage() {
           <div className={styles.aboutPhoto}>
             <Reveal variant="image" className={styles.aboutFrame}>
               <ParallaxImage speed={0.1} className={styles.fill}>
-                <Image src={photos.about.src} alt={photos.about.alt} fill sizes="(max-width: 900px) 100vw, 560px" />
+                <Image src={photos.about.src} alt={photos.about.alt} fill sizes="(max-width: 900px) 148vw, min(70vw, 1150px)" quality={85} />
               </ParallaxImage>
             </Reveal>
             <Reveal delay={350} className={styles.stat}>
@@ -291,7 +291,7 @@ export default function HomePage() {
           </Reveal>
           <Reveal delay={120} variant="image" className={styles.darkPhoto}>
             <ParallaxImage speed={0.1} className={styles.fill}>
-              <Image src={photos.control.src} alt={photos.control.alt} fill sizes="(max-width: 900px) 100vw, 520px" />
+              <Image src={photos.control.src} alt={photos.control.alt} fill sizes="(max-width: 900px) 120vw, min(100vw, 1536px)" quality={85} />
             </ParallaxImage>
           </Reveal>
         </div>
@@ -309,7 +309,7 @@ export default function HomePage() {
               <Link href={href} className={styles.segment}>
                 <div className={styles.segmentPhoto}>
                   <ParallaxImage speed={0.08} className={styles.fill}>
-                    <Image src={image.src} alt={image.alt} fill sizes="(max-width: 900px) 100vw, 400px" />
+                    <Image src={image.src} alt={image.alt} fill sizes="(max-width: 900px) 106vw, min(40vw, 620px)" quality={85} />
                   </ParallaxImage>
                   <span className={styles.badge}><Icon aria-hidden /></span>
                 </div>
@@ -395,7 +395,7 @@ export default function HomePage() {
               <Link href={`/resurse/${a.slug}/`} className={styles.article}>
                 <div className={styles.articlePhoto}>
                   <ParallaxImage speed={0.08} className={styles.fill}>
-                    <Image src={a.cover.src} alt={a.cover.alt} fill sizes="(max-width: 900px) 100vw, 400px" />
+                    <Image src={a.cover.src} alt={a.cover.alt} fill sizes="(max-width: 900px) 106vw, min(36vw, 560px)" quality={85} />
                   </ParallaxImage>
                 </div>
                 <span className={styles.articleBody}>

@@ -55,7 +55,7 @@ export default function EchipaPage() {
           {team.map((p, i) => (
             <Reveal as="li" key={p.photo} delay={i * 60} className={styles.card}>
               <figure className={styles.photo}>
-                <Image src={`/img/echipa/${p.photo}-foto.jpg`} alt={`${p.name}, ${p.role.toLowerCase()} la Daiamar`} fill sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 300px" />
+                <Image src={`/img/echipa/${p.photo}-foto.jpg`} alt={`${p.name}, ${p.role.toLowerCase()} la Daiamar`} fill sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, min(25vw, 400px)" quality={85} />
               </figure>
               <div className={styles.body}>
                 <span className={styles.name}>{p.name}</span>

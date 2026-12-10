@@ -86,7 +86,7 @@ export default function DesprePage() {
         <div className={styles.split}>
           <Reveal variant="image" className={styles.photo}>
             <ParallaxImage speed={0.1} className={styles.pxFill}>
-              <Image src={images.birouColegi.src} alt={images.birouColegi.alt} fill sizes="(max-width: 900px) 100vw, 560px" />
+              <Image src={images.birouColegi.src} alt={images.birouColegi.alt} fill sizes="(max-width: 900px) 148vw, min(70vw, 1150px)" quality={85} />
             </ParallaxImage>
           </Reveal>
           <Reveal delay={100} className={styles.text}>
