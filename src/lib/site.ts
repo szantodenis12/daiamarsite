@@ -1,5 +1,5 @@
 // Demo/preview deploys set NEXT_PUBLIC_SITE_URL to their own address so offer links, QR codes and e-mails point there.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.daiamar.ro").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.daiamar.ro").replace(/\/$/, "");
 // Anything that isn't the real domain stays out of search engines.
 export const IS_PRODUCTION_SITE = SITE_URL === "https://www.daiamar.ro";
 

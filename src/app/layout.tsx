@@ -12,8 +12,8 @@ export const metadata: Metadata = {
   description: "Servicii contabilitate în Oradea. Peste 20 de ani de experiență în cadrul ANAF, divizia control fiscal. Consultanță, resurse umane, reprezentare la controale.",
   applicationName: "Daiamar",
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
-  openGraph: { type: "website", siteName: "Daiamar", locale: "ro_RO", images: [{ url: "/opengraph-image.png", width: 1200, height: 630 }] },
-  twitter: { card: "summary_large_image" },
+  openGraph: { type: "website", siteName: "Daiamar", locale: "ro_RO", images: [{ url: "/opengraph-image.png?v=2", width: 1200, height: 630, alt: "Daiamar, servicii contabilitate în Oradea" }] },
+  twitter: { card: "summary_large_image", images: ["/opengraph-image.png?v=2"] },
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff" };

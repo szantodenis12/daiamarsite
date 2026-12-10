@@ -4,7 +4,7 @@ import { company, services, SITE_URL } from "@/lib/site";
 export const FIRM_ID = `${SITE_URL}/#firma`;
 export const SITE_ID = `${SITE_URL}/#site`;
 const LOGO = `${SITE_URL}${MARK}`;
-const IMAGE = `${SITE_URL}/opengraph-image.png`;
+const IMAGE = `${SITE_URL}/opengraph-image.png?v=2`;
 
 // Wikidata: Romania Q218, Oradea Q93358, Bihor County Q179588 (checked 06.11.2026).
 // The office is in Oradea; clients come from the whole country (Roland, 06.11.2026).
