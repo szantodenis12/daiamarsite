@@ -57,7 +57,7 @@ export default function DesprePage() {
             firme din Oradea, din Bihor și din toată țara.
           </p>
         }
-        image={images.intalnire}
+        image={images.despreDosare}
       />
 
       <section className={`wrap ${styles.section}`}>

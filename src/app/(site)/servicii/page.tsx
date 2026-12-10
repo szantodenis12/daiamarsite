@@ -84,7 +84,7 @@ export default function ServiciiPage() {
             pentru firme din Oradea, din Bihor și din toată țara.
           </p>
         }
-        image={images.documenteMasa}
+        image={images.serviciiSituatie}
       />
 
       <section className={`wrap ${styles.group}`}>

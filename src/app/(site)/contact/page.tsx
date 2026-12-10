@@ -60,7 +60,7 @@ export default function ContactPage() {
             consultanță fiscală, resurse umane.
           </p>
         }
-        image={images.birouLaptop}
+        image={images.contactTelefon}
       />
 
       <section className={`wrap ${styles.grid}`}>

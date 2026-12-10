@@ -24,4 +24,7 @@ export const images = {
   birouLaptop: { src: "/img/foto/birou-fereastra.jpg", alt: "Colegă Daiamar la birou, lângă fereastră" },
   birouDocumente: { src: "/img/foto/verificare-documente.jpg", alt: "Verificarea documentelor la birou" },
   birouDoiColegi: { src: "/img/foto/birou-echipa.jpg", alt: "Colege Daiamar în biroul de contabilitate" },
+  serviciiSituatie: { src: "/img/foto/servicii-situatie-financiara.jpg", alt: "Situație financiară tipărită pe birou, lângă calculator, pix și agendă" },
+  despreDosare: { src: "/img/foto/despre-dosare-contabile.jpg", alt: "Bibliorafturi Daiamar cu dosarele contabile lunare, pe raft" },
+  contactTelefon: { src: "/img/foto/contact-telefon.jpg", alt: "Telefon pe birou, apelând Daiamar la 0741 021 805" },
 } satisfies Record<string, SiteImage>;
