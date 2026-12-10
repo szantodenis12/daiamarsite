@@ -14,7 +14,7 @@ type PageMeta = {
 };
 
 // The layout appends " | Daiamar" (10 chars), so page titles stay under 50 characters.
-export function pageMeta({ title, description, path, image = "/opengraph-image.png", noindex, languages, type = "website", published }: PageMeta): Metadata {
+export function pageMeta({ title, description, path, image = "/opengraph-image.png?v=2", noindex, languages, type = "website", published }: PageMeta): Metadata {
   const url = `${SITE_URL}${path}`;
   return {
     title,
